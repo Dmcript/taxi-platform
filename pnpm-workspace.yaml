@@ -1,0 +1,4 @@
+# Monorepo for the taxi platform: NestJS API, Flutter apps, React panels.
+packages:
+  - "apps/api"
+  - "packages/*"

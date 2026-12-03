@@ -1,0 +1,20 @@
+{
+  "name": "taxi-platform",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "pnpm --filter @taxi/api build",
+    "typecheck": "pnpm --filter @taxi/api typecheck",
+    "lint": "pnpm --filter @taxi/api lint",
+    "test": "pnpm --filter @taxi/api test",
+    "test:e2e": "pnpm --filter @taxi/api test:e2e",
+    "test:cov": "pnpm --filter @taxi/api test:cov"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "1.9.4"
+  }
+}
